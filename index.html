@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Atelier manga</title>
+<link rel="icon" href="icone.png">
+<link rel="apple-touch-icon" href="icone.png">
+<link rel="manifest" href="manifest.json">
+<meta name="referrer" content="no-referrer">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav id="nav" aria-label="Rubriques"></nav>
+<main id="page"></main>
+
+<div id="dicto">
+  <button id="micro" type="button" aria-pressed="false" title="Raccourci : F2">
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect x="8.5" y="2" width="7" height="12" rx="3.5" fill="currentColor"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    <span>Dicter</span>
+  </button>
+  <p id="entendu" aria-live="polite"></p>
+</div>
+<div id="toast" role="status" hidden></div>
+<div id="panne" role="alert" hidden>L’atelier est arrêté : tes images et tes changements ne passent plus. Double-clique sur « Lancer Atelier Manga », cette page repartira toute seule.</div>
+<dialog id="feuille"></dialog>
+
+<script src="stock.js"></script>
+<script src="voix.js"></script>
+<script src="images.js"></script>
+<script src="cartes.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
